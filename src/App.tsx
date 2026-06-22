@@ -24,7 +24,7 @@ function App() {
         <ThemeProvider>
           <DevtoolsProvider>
             <Refine
-              dataProvider={dataProvider}
+              dataProvider={dataProvider} // contains all the data to be forwarded & used within the application globally
               notificationProvider={useNotificationProvider()}
               routerProvider={routerProvider}
               options={{
